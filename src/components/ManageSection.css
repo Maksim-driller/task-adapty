@@ -1,0 +1,42 @@
+.manage-section {
+  background: #fff;
+  padding: 100px 0;
+}
+
+.manage-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.manage-title {
+  font-size: 48px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 80px;
+  line-height: 1.2;
+}
+
+.manage-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.manage-card {
+  background: #F9F9F9;
+  border-radius: 16px;
+  padding: 40px;
+  min-height: 400px;
+}
+
+.card-content h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.card-content p {
+  font-size: 16px;
+  color: #666;
+}

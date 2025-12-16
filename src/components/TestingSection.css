@@ -1,0 +1,231 @@
+.testing-section {
+  background: #fff;
+  padding: 100px 0;
+}
+
+.testing-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.testing-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.testing-title {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.testing-description {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.testing-link {
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.testimonial {
+  background: #F9F9F9;
+  padding: 32px;
+  border-radius: 16px;
+  margin-top: 20px;
+}
+
+.testimonial-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.testimonial-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.testimonial-author {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.author-avatar {
+  width: 48px;
+  height: 48px;
+  background: #ddd;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.author-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.author-name {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.author-role {
+  font-size: 13px;
+  color: #666;
+}
+
+.testing-right {
+  position: relative;
+}
+
+.phone-comparison {
+  background: #4A6D5C;
+  border-radius: 24px;
+  padding: 60px 40px;
+  position: relative;
+}
+
+.comparison-phones {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.phone-mock {
+  text-align: center;
+}
+
+.phone-screen-variant {
+  width: 160px;
+  height: 320px;
+  background: linear-gradient(180deg, #E8F3EE 0%, #C5E1D8 100%);
+  border-radius: 32px;
+  margin-bottom: 12px;
+  border: 12px solid #2a2a2a;
+}
+
+.phone-label {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.predicted-winner {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 180px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.winner-icon {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.winner-title {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.winner-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.winner-stat {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.stat-value {
+  font-weight: 700;
+}
+
+.refund-section {
+  background: #fff;
+  padding: 100px 0;
+}
+
+.refund-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.refund-left {
+  position: relative;
+}
+
+.refund-chart {
+  background: #D4E8E0;
+  border-radius: 24px;
+  padding: 60px 40px;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-placeholder-refund {
+  width: 100%;
+  height: 300px;
+  background: #fff;
+  border-radius: 16px;
+}
+
+.refund-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.refund-title {
+  font-size: 48px;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.refund-description {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.refund-link {
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+}

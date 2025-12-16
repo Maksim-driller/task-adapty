@@ -1,0 +1,32 @@
+.companies-section {
+  background: #fff;
+  padding: 60px 0;
+}
+
+.companies-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+  text-align: center;
+}
+
+.companies-text {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.companies-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.company-logo {
+  font-size: 24px;
+  font-weight: 600;
+  color: #999;
+  opacity: 0.6;
+}
